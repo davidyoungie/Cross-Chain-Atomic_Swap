@@ -323,7 +323,6 @@
     (fold batch-initialize-helper swaps-data (ok (list)))
   )
 )
-
 (define-private (batch-initialize-helper
   (swap-data {
     participant: principal,
