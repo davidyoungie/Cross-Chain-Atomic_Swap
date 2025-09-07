@@ -228,7 +228,6 @@
   (ok true)
   )
 )
-
 (define-public (get-swap-secret (swap-id uint))
   (let (
     (swap-data (unwrap! (map-get? swaps swap-id) ERR-SWAP-NOT-FOUND))
