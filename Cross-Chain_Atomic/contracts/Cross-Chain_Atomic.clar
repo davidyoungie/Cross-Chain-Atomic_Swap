@@ -299,7 +299,6 @@
     (ok true)
   )
 )
-
 (define-public (withdraw-fees (amount uint))
   (begin
     (asserts! (is-eq tx-sender CONTRACT-OWNER) ERR-UNAUTHORIZED)
